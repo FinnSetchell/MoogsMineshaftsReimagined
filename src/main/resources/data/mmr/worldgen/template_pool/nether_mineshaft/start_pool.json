@@ -10,14 +10,14 @@
         "location": "mmr:1_20_5/nether_mineshaft/start_room",
         "processors": "mmr:nether_mineshaft_start",
         "enhanced_terrain_adaptation": {
-          "kernel_size": 9,
-          "kernel_distance": 7,
+          "kernel_size": 20,
+          "kernel_distance": 36,
           "top": "carve",
           "bottom": "bury",
           "bottom_offset": 1.0,
           "padding": {
             "x": 2,
-            "top": 2,
+            "top": 4,
             "bottom": 0,
             "z": 2
           }

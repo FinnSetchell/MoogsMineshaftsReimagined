@@ -9,19 +9,6 @@
         "projection": "rigid",
         "location": "mmr:1_20_5/nether_mineshaft/mineshaft_entrance_stairs",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 9,
-          "kernel_distance": 7,
-          "top": "bury",
-          "bottom": "bury",
-          "bottom_offset": 1.0,
-          "padding": {
-            "x": 2,
-            "top": 2,
-            "bottom": 0,
-            "z": 2
-          }
-        },
         "locations": {
           "1.20-1.20.4": "mmr:1_20_0/nether_mineshaft/mineshaft_entrance_stairs",
           "1.20.5-1.20.6": "mmr:1_20_5/nether_mineshaft/mineshaft_entrance_stairs"
