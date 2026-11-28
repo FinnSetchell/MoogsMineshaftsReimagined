@@ -9,12 +9,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/crossing_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/crossing_1"
         }
@@ -27,12 +21,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/crossing_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/crossing_2",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/crossing_2"
@@ -46,12 +34,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/crossing_3",
         "processors": "mmr:nether_mineshaft_no_basalt_brute_spawner",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/crossing_3",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/crossing_3"
@@ -65,12 +47,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/crossing_4",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/crossing_4"
         }
@@ -83,12 +59,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/corner_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/corner_1",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/corner_1"
@@ -102,12 +72,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/corner_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/corner_2",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/corner_2"
@@ -121,12 +85,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/corner_3",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/corner_3",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/corner_3"
@@ -140,12 +98,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/corner_4",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/corner_4",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/corner_4"
@@ -159,12 +111,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/corner_5",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/corner_5",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/corner_5"
@@ -178,12 +124,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_4/nether_mineshaft/straight_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/straight_1",
           "1.21.4-26.3": "mmr:1_21_4/nether_mineshaft/straight_1"
@@ -197,12 +137,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/straight_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/straight_2"
         }
@@ -215,12 +149,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/straight_3",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/straight_3"
         }
@@ -233,12 +161,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/straight_4",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/straight_4"
         }
@@ -264,12 +186,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/straight_6",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/straight_6",
           "1.21.4-1.21.8": "mmr:1_21_4/nether_mineshaft/straight_6",
@@ -284,12 +200,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/straight_7",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/straight_7",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/straight_7"
@@ -303,12 +213,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/straight_8",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/straight_8",
           "1.21.4-1.21.8": "mmr:1_21_4/nether_mineshaft/straight_8",
@@ -323,12 +227,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_4/nether_mineshaft/end_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/end_1",
           "1.21.4-26.3": "mmr:1_21_4/nether_mineshaft/end_1"
@@ -342,12 +240,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/end_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/end_2",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/end_2"
@@ -361,12 +253,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/end_3",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/end_3",
           "1.21.4-1.21.8": "mmr:1_21_4/nether_mineshaft/end_3",
@@ -381,12 +267,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_4/nether_mineshaft/end_4",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/end_4",
           "1.21.4-26.3": "mmr:1_21_4/nether_mineshaft/end_4"
@@ -400,12 +280,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/long_end_1",
         "processors": "mmr:nether_mineshaft_no_basalt_nether_spawner",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/long_end_1",
           "1.21.4-1.21.8": "mmr:1_21_4/nether_mineshaft/long_end_1",
@@ -420,12 +294,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_4/nether_mineshaft/long_straight_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/long_straight_1",
           "1.21.4-26.3": "mmr:1_21_4/nether_mineshaft/long_straight_1"
@@ -439,12 +307,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_4/nether_mineshaft/staircase_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/staircase_1",
           "1.21.4-26.3": "mmr:1_21_4/nether_mineshaft/staircase_1"
@@ -458,12 +320,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/staircase_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/staircase_2",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/staircase_2"
@@ -477,12 +333,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/staircase_3",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/staircase_3"
         }
@@ -495,12 +345,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/round_staircase_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/round_staircase_1"
         }
@@ -513,12 +357,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/round_staircase_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/round_staircase_2"
         }
@@ -531,12 +369,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/round_staircase_3",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/round_staircase_3"
         }
@@ -549,12 +381,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/special_corner_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/special_corner_1",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/special_corner_1"
@@ -568,12 +394,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/special_corner_2",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.4": "mmr:1_21_0/nether_mineshaft/special_corner_2",
           "1.21.5-1.21.8": "mmr:1_21_5/nether_mineshaft/special_corner_2",
@@ -588,12 +408,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/tnt_corner_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.8": "mmr:1_21_0/nether_mineshaft/tnt_corner_1",
           "1.21.9-26.3": "mmr:1_21_9/nether_mineshaft/tnt_corner_1"
@@ -607,12 +421,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_0/nether_mineshaft/special_crossing_1",
         "processors": "mmr:nether_mineshaft_no_basalt",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-26.3": "mmr:1_21_0/nether_mineshaft/special_crossing_1"
         }
@@ -625,12 +433,6 @@
         "projection": "rigid",
         "location": "mmr:1_21_9/nether_mineshaft/special_crossing_2",
         "processors": "mmr:nether_mineshaft_no_basalt_nether_spawner",
-        "enhanced_terrain_adaptation": {
-          "kernel_size": 5,
-          "kernel_distance": 4,
-          "top": "bury",
-          "bottom": "bury"
-        },
         "locations": {
           "1.21-1.21.3": "mmr:1_21_0/nether_mineshaft/special_crossing_2",
           "1.21.4": "mmr:1_21_4/nether_mineshaft/special_crossing_2",
