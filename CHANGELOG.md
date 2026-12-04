@@ -20,9 +20,10 @@
 - Chests in the mineshafts that couldn't be opened because of a block above them now open
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - Some of the quartz and gold ore in the Nether mineshaft is now ancient debris
 - The Nether mineshaft now generates lower and mostly buried in netherrack, so it no longer breaks through the Nether roof
+- Mineshaft advancements now have their own tab, the snowy mineshaft one is renamed "Snow way down", and a new "Jailbreak" advancement rewards looting the warden's prison in a Deep Dark Mineshaft
 
 ---
 
