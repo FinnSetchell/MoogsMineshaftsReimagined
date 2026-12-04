@@ -1,5 +1,4 @@
 {
-  "parent": "minecraft:adventure/root",
   "display": {
     "icon": {
       "id": "minecraft:iron_pickaxe"
@@ -12,6 +11,7 @@
       "translate": "advancements.mmr.root.description",
       "fallback": "Discover one of Moog's Mineshafts"
     },
+    "background": "minecraft:gui/advancements/backgrounds/stone",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
