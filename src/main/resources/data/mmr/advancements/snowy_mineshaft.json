@@ -7,7 +7,7 @@
     },
     "title": {
       "translate": "advancements.mmr.snowy_mineshaft.title",
-      "fallback": "Hey look! An igloo!"
+      "fallback": "Snow way down"
     },
     "description": {
       "translate": "advancements.mmr.snowy_mineshaft.description",
