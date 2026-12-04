@@ -6,7 +6,7 @@
     },
     "title": {
       "translate": "advancements.mmr.root.title",
-      "fallback": "Watch your step"
+      "fallback": "Moog's Mineshafts Reimagined"
     },
     "description": {
       "translate": "advancements.mmr.root.description",
