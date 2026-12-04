@@ -2,7 +2,7 @@
 
 ---
 
-## [1.1.1]
+## [1.2.0]
 
 ### Added
 - Treasure chests in the desert, mesa, jungle, dark oak, mushroom and snowy mineshafts can hold a map to another kind of mineshaft
